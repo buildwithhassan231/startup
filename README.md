@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Startup — Digital Agency Landing Page
 
-## Getting Started
+A modern digital agency / startup landing page built with Next.js 16, React 19 and Tailwind CSS 4.
 
-First, run the development server:
+## What it is
+
+A production-style agency site: hero video, awards strip, services grid, work showcase, stats counter, strategy steps and FAQ — built to turn visitors into customers.
+
+> "We Deliver Excellence. Everything you need to get found, get clicks and get customers, from one team."
+
+## Sections
+
+- Hero video
+- Award strip
+- Services grid
+- Our Work showcase (6 projects)
+- Stats counter
+- Strategy steps
+- FAQ
+
+## Tech Stack
+
+- Next.js 16 (App Router, Turbopack)
+- React 19
+- Tailwind CSS 4
+- Framer Motion, Lucide icons
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Live demo
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Not deployed yet — add the live URL here when it is deployed.
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Muhammad Hassan — Frontend Developer, Riyadh, Saudi Arabia
+- Portfolio: https://portfolio-nextjs-iota-dusky.vercel.app
+- LinkedIn: https://www.linkedin.com/in/hassan-merndev/
+- GitHub: https://github.com/buildwithhassan231
+- Email: hassanwebdev3@gmail.com
