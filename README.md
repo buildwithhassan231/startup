@@ -42,6 +42,6 @@ Not deployed yet — add the live URL here when it is deployed.
 
 Muhammad Hassan — Frontend Developer, Riyadh, Saudi Arabia
 - Portfolio: https://portfolio-nextjs-iota-dusky.vercel.app
-- LinkedIn: https://www.linkedin.com/in/hassan-merndev/
+- LinkedIn: https://www.linkedin.com/in/muhammad-hassan-developer/
 - GitHub: https://github.com/buildwithhassan231
 - Email: hassanwebdev3@gmail.com
